@@ -1,0 +1,2 @@
+deepeval==3.8.4
+sentry-sdk==1.27.0
